@@ -1,7 +1,6 @@
 ## Semantic Parsing / Sequence to Logical Form
 
-*  Semantic Parsing with Neural Hybrid Trees
-
+* Semantic Parsing with Neural Hybrid Trees
 [[2017-AAAI](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjBqfD3tNnYAhUW5GMKHYijC1wQFggtMAA&url=https%3A%2F%2Fwww.aaai.org%2Focs%2Findex.php%2FAAAI%2FAAAI17%2Fpaper%2Fdownload%2F14843%2F14221&usg=AOvVaw33JqJxCDQEDmxpBHX-0MEb)]
 
 * Neural Semantic Parsing with Type Constraints for Semi-structured Tables
