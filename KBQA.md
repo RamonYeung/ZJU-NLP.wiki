@@ -1,5 +1,3 @@
-Paper list
-
 ## Paper List (Unsorted)
 * [20YY-MM][[arXiv](http)] [Title]
 * [20YY-MM][[NIPS](http)]  [Title]
