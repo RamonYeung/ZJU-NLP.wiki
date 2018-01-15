@@ -10,16 +10,3 @@
 ## Applications / Applied Data Science
 * [[20YY-KDD](http)]   Title
 
-## semantic parsing / sequence to logical form
-* [[2017-Aaai](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjBqfD3tNnYAhUW5GMKHYijC1wQFggtMAA&url=https%3A%2F%2Fwww.aaai.org%2Focs%2Findex.php%2FAAAI%2FAAAI17%2Fpaper%2Fdownload%2F14843%2F14221&usg=AOvVaw33JqJxCDQEDmxpBHX-0MEb)] [semantic parsing with neural hybrid trees]
-* [[2017-EMNLP](http://ai2-website.s3.amazonaws.com/publications/wikitables.pdf)] [neural semantic parsing with type constraints for semi-structured tables]
-* [[2017](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwiAjOD0tdnYAhUDzWMKHQJYBngQFghGMAM&url=https%3A%2F%2Fopenreview.net%2Fpdf%3Fid%3DSyx6bz-Ab&usg=AOvVaw3nOeLSlO2fJImqfsKzMRqf)] [seq2sql generating structured queries from natural language using reinforcement learning]
-* [[2017](http://arxiv.org/abs/1711.06061)] [An Encoder-Decoder Framework Translating Natural Language to Database Queries]
-* [[2017](https://arxiv.org/abs/1711.05066)] [Learning an Executable Neural Semantic Parser]
-* [[2018](https://arxiv.org/abs/1711.04436)] [SQLNet: Generating Structured Queries From Natural Language Without Reinforcement Learning]
-* [[2017-ACL](https://arxiv.org/abs/1704.08760) [Learning a Neural Semantic Parser from User Feedback])
-* [[2016-ACL](http://arxiv.org/abs/1606.03622)] [Data Recombination for Neural Semantic Parsing]
-* [[2016-ACL](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiOr9STudnYAhUB4mMKHXX3DVkQFggrMAA&url=http%3A%2F%2Fwww.aclweb.org%2Fanthology%2FP16-1127&usg=AOvVaw2KPmEyoGAwlRHDbRroPHKl)] [Sequence-based Structured Prediction for Semantic Parsing]
-* [[2016-EMNLP](http://arxiv.org/abs/1609.09315)] [Semantic Parsing with Semi-Supervised Sequential Autoencoders]
-* [[2017-ACL](http://arxiv.org/abs/1612.01197)] [Neural Symbolic Machines: Learning Semantic Parsers on Freebase with Weak Supervision]
-* [[2016-ACL](https://arxiv.org/abs/1601.01280)] [Language to Logical Form with Neural Attention]
