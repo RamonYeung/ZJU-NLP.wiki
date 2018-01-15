@@ -4,20 +4,30 @@
 [[2017-AAAI](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjBqfD3tNnYAhUW5GMKHYijC1wQFggtMAA&url=https%3A%2F%2Fwww.aaai.org%2Focs%2Findex.php%2FAAAI%2FAAAI17%2Fpaper%2Fdownload%2F14843%2F14221&usg=AOvVaw33JqJxCDQEDmxpBHX-0MEb)]
 
 * Neural Semantic Parsing with Type Constraints for Semi-structured Tables
-
 [[2017-EMNLP](http://ai2-website.s3.amazonaws.com/publications/wikitables.pdf)]
 
-* [[2017](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwiAjOD0tdnYAhUDzWMKHQJYBngQFghGMAM&url=https%3A%2F%2Fopenreview.net%2Fpdf%3Fid%3DSyx6bz-Ab&usg=AOvVaw3nOeLSlO2fJImqfsKzMRqf)] seq2sql generating structured queries from natural language using reinforcement learning
-* [[2017](http://arxiv.org/abs/1711.06061)] An Encoder-Decoder Framework Translating Natural Language to Database Queries
+* Seq2sql Generating Structured Queries from Natural Language using Reinforcement Learning
+[[2017](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwiAjOD0tdnYAhUDzWMKHQJYBngQFghGMAM&url=https%3A%2F%2Fopenreview.net%2Fpdf%3Fid%3DSyx6bz-Ab&usg=AOvVaw3nOeLSlO2fJImqfsKzMRqf)] 
+
+* An Encoder-Decoder Framework Translating Natural Language to Database Queries
+[[2017](http://arxiv.org/abs/1711.06061)] 
 
 ## Paper List (Unsorted)
-* [[20YY-arXiv](http)] Title
-* [[20YY-NIPS](http)]  Title
-* [[20YY-IJCAI](http)] Title
-* [[20YY-ICML](http)]  Title
-* [[20YY-ICLR](http)]  Title
-* [[20YY-AAAI](http)]  Title
-* [[20YY-WWW](http)]   Title
+* Title
+[[20YY-arXiv](http)] 
+* Title
+[[20YY-NIPS](http)]  
+* Title
+[[20YY-IJCAI](http)]
+* Title
+[[20YY-ICML](http)]
+* Title
+[[20YY-ICLR](http)]
+* Title
+[[20YY-AAAI](http)]
+* Title
+[[20YY-WWW](http)]
 
 ## Applications / Applied Data Science
-* [[20YY-KDD](http)]   Title
+* Title
+[[20YY-KDD](http)]
