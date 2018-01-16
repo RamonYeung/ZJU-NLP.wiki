@@ -46,6 +46,11 @@ Here are our reading list for multiple topics including:
 * Language to Logical Form with Neural Attention 
 [[2016-ACL](https://arxiv.org/abs/1601.01280)]
 
+## Reinforcement Learning
+
+* From Language to Programs: Bridging Reinforcement Learning and Maximum Marginal Likelihood
+[[2017](https://arxiv.org/pdf/1704.07926.pdf)]
+
 ## Paper List (Unsorted)
 * Title
 [[20YY-arXiv](http)] 
