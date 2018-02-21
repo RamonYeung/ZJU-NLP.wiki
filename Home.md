@@ -68,6 +68,11 @@ Here are our reading list for multiple topics including:
 * Neuronlike adaptive elements that can solve difficult learning control problems **(Known as _Actor-Critic_)**
 [[1983](http://ieeexplore.ieee.org/document/6313077/)]
 
+* Learning to Predict by the Methods of Temporal Differences **(Known as TD Learning_)**
+[[1988](https://link.springer.com/content/pdf/10.1007/BF00115009.pdf)]
+
+
+
 ### Theories
 Convergence of Stochastic Iterative Dynamic Programming Algorithms **(Learning Rate Schedule)**
 [[1994](http://papers.nips.cc/paper/764-convergence-of-stochastic-iterative-dynamic-programming-algorithms.pdf)]
