@@ -2,6 +2,8 @@
 
 Here are our reading list for multiple topics including:
 
+
+
 ## Semantic Parsing / Sequence to Logical Form
 
 * Semantic Parsing with Neural Hybrid Trees 
@@ -46,10 +48,14 @@ Here are our reading list for multiple topics including:
 * Language to Logical Form with Neural Attention 
 [[2016-ACL](https://arxiv.org/abs/1601.01280)]
 
+
+
 ## Reinforcement Learning
 
 * From Language to Programs: Bridging Reinforcement Learning and Maximum Marginal Likelihood
 [[2017](https://arxiv.org/pdf/1704.07926.pdf)]
+
+
 
 ### Classic Papers
 
@@ -73,10 +79,11 @@ Here are our reading list for multiple topics including:
 
 
 
-### Theories
+### Fundamental Theories
 
 * Convergence of Stochastic Iterative Dynamic Programming Algorithms **(Learning Rate Schedule)**
 [[1994](http://papers.nips.cc/paper/764-convergence-of-stochastic-iterative-dynamic-programming-algorithms.pdf)]
+
 
 
 ## Paper List (Unsorted)
