@@ -55,7 +55,11 @@ Here are our reading list for multiple topics including:
 * From Language to Programs: Bridging Reinforcement Learning and Maximum Marginal Likelihood
 [[2017](https://arxiv.org/pdf/1704.07926.pdf)]
 
+* Prioritized Experience Replay
+[[2015](https://arxiv.org/pdf/1511.05952)]
 
+* Dueling Network Architectures for Deep Reinforcement Learning 
+[[2015](https://arxiv.org/pdf/1511.06581.pdf)]
 
 ### Classic Papers
 
@@ -79,6 +83,11 @@ Here are our reading list for multiple topics including:
 
 * Human-level Control Through Deep Reinforcement Learning **(Known as _DQN_)**
 [[2015](http://www.davidqiu.com:8888/research/nature14236.pdf)]
+
+* Double Reinforcement Learning with Double Q-learning **(Known as _Double DQN, DDQN_)**
+[[2016](http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/12389/11847)]
+
+
 
 
 ### Fundamental Theories
