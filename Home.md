@@ -97,7 +97,7 @@ Here are our reading list for multiple topics including:
 ### Fundamental Theories
 
 * Convergence of Stochastic Iterative Dynamic Programming Algorithms **(Learning Rate Schedule)**
-[[1994](http://papers.nips.cc/paper/764-convergence-of-stochastic-iterative-dynamic-programming-algorithms.pdf)]
+[[1994-NIPS](http://papers.nips.cc/paper/764-convergence-of-stochastic-iterative-dynamic-programming-algorithms.pdf)]
 
 * Reinforcement Learning for Robots Using Neural Networks **(Known as _Experience Replay_)**
 [[1993](http://www.dtic.mil/dtic/tr/fulltext/u2/a261434.pdf)]
