@@ -66,8 +66,12 @@ Here are our reading list for multiple topics including:
 * Online Q-learning using Connectionist Systems **(Known as _Sarsa_)**
 [[1994](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.17.2539&rep=rep1&type=pdf)]
 
-* Policy Gradient Methods for Reinforcement Learning with Function Approximation
-[[2000](http://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation.pdf)]
+* **Policy Gradient** Methods for Reinforcement Learning with Function Approximation
+[[2000-NIPS](http://papers.nips.cc/paper/1713-policy-gradient-methods-for-reinforcement-learning-with-function-approximation.pdf)]
+
+* A **Natural Policy Gradient**
+[[2002-NIPS](http://papers.nips.cc/paper/2073-a-natural-policy-gradient.pdf)]
+
 
 * Q Learning
 [[1992](https://link.springer.com/content/pdf/10.1007/BF00992698.pdf)]
