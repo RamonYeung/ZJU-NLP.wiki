@@ -86,10 +86,10 @@ Here are our reading list for multiple topics including:
 [[1988](https://link.springer.com/content/pdf/10.1007/BF00115009.pdf)]
 
 * Human-level Control Through Deep Reinforcement Learning **(Known as _DQN_)**
-[[2015](http://www.davidqiu.com:8888/research/nature14236.pdf)]
+[[2015-Nature](http://www.davidqiu.com:8888/research/nature14236.pdf)]
 
 * Double Reinforcement Learning with Double Q-learning **(Known as _Double DQN, DDQN_)**
-[[2016](http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/12389/11847)]
+[[2016-AAAI](http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/12389/11847)]
 
 
 
