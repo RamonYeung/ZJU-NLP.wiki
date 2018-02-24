@@ -72,7 +72,6 @@ Here are our reading list for multiple topics including:
 * A **Natural Policy Gradient**
 [[2002-NIPS](http://papers.nips.cc/paper/2073-a-natural-policy-gradient.pdf)]
 
-
 * Q Learning
 [[1992](https://link.springer.com/content/pdf/10.1007/BF00992698.pdf)]
 
@@ -91,6 +90,9 @@ Here are our reading list for multiple topics including:
 * Double Reinforcement Learning with Double Q-learning **(Known as _Double DQN, DDQN_)**
 [[2016-AAAI](http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/12389/11847)]
 
+* Deterministic policy gradient algorithms **(Known as _DPG_)** 2014-ICML
+
+* Continuous control with deep reinforcement learning **(Known as _DDPG_)** 2015-ICLR
 
 
 
@@ -104,6 +106,12 @@ Here are our reading list for multiple topics including:
 
 * On a Connection between Importance Sampling and the Likelihood Ratio Policy Gradient
 [[2011-NIPS](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
+
+* Gradient Estimation 2006
+
+* Gradient Estimation using Stochastic Computation Graphs 2015-NIPS
+
+
 
 ## Paper List (Unsorted)
 * Title
