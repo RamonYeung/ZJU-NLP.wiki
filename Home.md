@@ -103,7 +103,7 @@ Here are our reading list for multiple topics including:
 [[1993](http://www.dtic.mil/dtic/tr/fulltext/u2/a261434.pdf)]
 
 * On a Connection between Importance Sampling and the Likelihood Ratio Policy Gradient
-[[2011](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
+[[2011-NIPS](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
 
 ## Paper List (Unsorted)
 * Title
