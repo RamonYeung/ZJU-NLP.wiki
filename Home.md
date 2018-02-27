@@ -94,6 +94,8 @@ Here are our reading list for multiple topics including:
 
 * Continuous control with deep reinforcement learning **(Known as _DDPG_)** 2015-ICLR
 
+* Asynchronous Methods for Deep Reinforcement Learning **(Known as _A3C_)**
+[[2016](http://proceedings.mlr.press/v48/mniha16.pdf)]
 
 
 ### Fundamental Theories
