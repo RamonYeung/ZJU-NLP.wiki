@@ -107,11 +107,16 @@ Here are our reading list for multiple topics including:
 * On a Connection between Importance Sampling and the Likelihood Ratio Policy Gradient
 [[2011-NIPS](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
 
+#### Gradient Estimation
 * Gradient Estimation 2006
 
 * Gradient Estimation using Stochastic Computation Graphs 2015-NIPS
 
+* Infinite Horizon Policy Gradient Estimation **(Known as GPOMDP_)**
+[[2011-JAIR](http://www.jair.org/media/806/live-806-1942-jair.pdf)]
 
+* Policy Gradient Methods for Robotics
+[[2006-IROS](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/IROS2006-Peters_%5b0%5d.pdf)]
 
 ## Paper List (Unsorted)
 * Title
