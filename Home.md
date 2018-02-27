@@ -108,9 +108,11 @@ Here are our reading list for multiple topics including:
 [[2011-NIPS](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
 
 #### Gradient Estimation
-* Gradient Estimation 2006
+* Stochastic Gradient Estimation 
+[[2006](http://www.dtic.mil/dtic/tr/fulltext/u2/a438511.pdf)]
 
-* Gradient Estimation using Stochastic Computation Graphs 2015-NIPS
+* Gradient Estimation using Stochastic Computation Graphs 
+[[2015-NIPS](https://arxiv.org/pdf/1506.05254.pdf)]
 
 * Infinite Horizon Policy Gradient Estimation **(Known as GPOMDP_)**
 [[2011-JAIR](http://www.jair.org/media/806/live-806-1942-jair.pdf)]
