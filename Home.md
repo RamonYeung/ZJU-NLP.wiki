@@ -90,9 +90,11 @@ Here are our reading list for multiple topics including:
 * Double Reinforcement Learning with Double Q-learning **(Known as _Double DQN, DDQN_)**
 [[2016-AAAI](http://www.aaai.org/ocs/index.php/AAAI/AAAI16/paper/download/12389/11847)]
 
-* Deterministic policy gradient algorithms **(Known as _DPG_)** 2014-ICML
+* Deterministic policy gradient algorithms **(Known as _DPG_)** 
+[[2014-ICML](http://proceedings.mlr.press/v32/silver14.pdf)]
 
-* Continuous control with deep reinforcement learning **(Known as _DDPG_)** 2015-ICLR
+* Continuous control with deep reinforcement learning **(Known as _DDPG_)** 
+[[2015-ICLR](https://arxiv.org/pdf/1509.02971.pdf)]
 
 * Asynchronous Methods for Deep Reinforcement Learning **(Known as _A3C_)**
 [[2016](http://proceedings.mlr.press/v48/mniha16.pdf)]
