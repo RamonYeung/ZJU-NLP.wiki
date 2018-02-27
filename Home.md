@@ -107,6 +107,7 @@ Here are our reading list for multiple topics including:
 * On a Connection between Importance Sampling and the Likelihood Ratio Policy Gradient
 [[2011-NIPS](https://papers.nips.cc/paper/3922-on-a-connection-between-importance-sampling-and-the-likelihood-ratio-policy-gradient.pdf)]
 
+
 #### Gradient Estimation
 * Stochastic Gradient Estimation 
 [[2006](http://www.dtic.mil/dtic/tr/fulltext/u2/a438511.pdf)]
@@ -119,6 +120,13 @@ Here are our reading list for multiple topics including:
 
 * Policy Gradient Methods for Robotics
 [[2006-IROS](http://www.kyb.mpg.de/fileadmin/user_upload/files/publications/attachments/IROS2006-Peters_%5b0%5d.pdf)]
+
+
+#### Variance Reduction
+* Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning
+[[2004-JMLR](http://jmlr.csail.mit.edu/papers/volume5/greensmith04a/greensmith04a.pdf)]
+
+
 
 ## Paper List (Unsorted)
 * Title
